@@ -6,7 +6,7 @@ Hardware:
 
 CPU :AMD Ryzen Threadripper 3970X 32-Core
 
-RAM: 32G x8
+RAM: 32G x8 ddr4 3200
 
 NIC: 10G x2
 
