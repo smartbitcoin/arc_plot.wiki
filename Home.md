@@ -3,13 +3,19 @@ Welcome to the arc_plot wiki!
 Benchmark:
 
 Hardware:
-CPU :AMD Ryzen Threadripper 3970X 32-Core 
+CPU :AMD Ryzen Threadripper 3970X 32-Core
+
 RAM: 32G x8
+
 NIC: 10G x2
+
 SSD: Solidigm P41 plus 512G x 2 
+
 NRD: 128G PC with 10G NIC
 
+
 Operation system:
+
 ubuntu server 22.04
 
 ![image](https://user-images.githubusercontent.com/5984485/203686279-40040b15-7b91-4d30-a3cf-b7ff92597888.png)
