@@ -3,6 +3,7 @@ Welcome to the arc_plot wiki!
 Benchmark:
 
 Hardware:
+
 CPU :AMD Ryzen Threadripper 3970X 32-Core
 
 RAM: 32G x8
