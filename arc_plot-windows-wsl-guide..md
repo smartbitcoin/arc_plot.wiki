@@ -10,4 +10,11 @@ reboot after done.
 
 2.  install ubuntu from microsoft store.
 
-3. run arc_plot as under linux.
+3.  allocate 128G ram to ubuntu
+create a file: .wslconfig in your c:\users\yourname folder, and set as following , ( your memory config for run arc_plot, suggest 128GB)
+```
+[wsl2]
+memory=128GB
+```
+
+4, all done , arc_plot can run as same as in ubunut linux.
