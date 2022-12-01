@@ -24,3 +24,12 @@ to make this config take effect.
 
 4, all done ,restart your ubuntu 22.04 in app,
  arc_plot can run as same as in ubunut linux.
+
+
+hint:
+
+in powershell
+```
+GET-CimInstance -query "SELECT * from Win32_DiskDrive"
+```
+will show the windows 's disk mapping name to wsl.  It will get much better performance using spare disk mount natively into wsl.
