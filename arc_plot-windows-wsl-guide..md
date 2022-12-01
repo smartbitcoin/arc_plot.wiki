@@ -16,5 +16,11 @@ create a file: .wslconfig in your c:\users\yourname folder, and set as following
 [wsl2]
 memory=128GB
 ```
+in powershell:
+```
+wsl --shutdown
+```
+to make this config take effect.
 
-4, all done , arc_plot can run as same as in ubunut linux.
+4, all done ,restart your ubuntu 22.04 in app,
+ arc_plot can run as same as in ubunut linux.
