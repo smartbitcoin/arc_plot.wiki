@@ -1,8 +1,18 @@
 test setup.
 
-cpu: i9 13900KF
-ram: ddr4 128G ( frequency from 2400 -  3900 )
+cpu: i9 13900KF ( default clock )
+
+ram: ddr4 128G ( frequency from 2400 -  3900,  3200 downclock or over clock )
+
 ssd: p41 plus x 2
+
+result:
+
+![Screenshot from 2022-12-02 22-01-21](https://user-images.githubusercontent.com/5984485/205419404-309e1db5-a138-423c-9a62-35878b5353e9.png)
+
+
+details:
+
 
 1. MM 110G ramdisk ( ddr4-3900 )
 ```
