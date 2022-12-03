@@ -49,7 +49,52 @@ Phase 3 took 249.577 sec, wrote 21874847554 entries to final plot
 Phase 4 took 28.3727 sec, final plot size is 108821847931 bytes
 Total plot creation time was 1215.22 sec (20.2536 min)
 ```
-arc_plot 110G ddr4-3200
+
+2. arc_plot 110G ddr4-2400
+```
+****************************************************************************************
+**                                 Phase 1: creating plot                             **
+****************************************************************************************
+[P1] Table 1 took 4.04782 sec
+[P1] Table 2 took 46.4827 sec, found 4294896552 matches
+[P1] Table 3 took 102.24 sec, found 4294806163 matches
+[P1] Table 4 took 114.989 sec, found 4294567710 matches
+[P1] Table 5 took 112.02 sec, found 4294229978 matches
+[P1] Table 6 took 96.4061 sec, found 4293564321 matches
+[P1] Table 7 took 75.9352 sec, found 4292276827 matches
+Phase 1 took 552.653 sec
+
+****************************************************************************************
+**                                 Phase 2: compressing plot                          **
+****************************************************************************************
+[prescan] took 129.075 sec
+[P2] Table 2.a took 13.0655 sec, wrote 3428988173 right entries
+[P2] Table 2.b took 40.1547 sec, wrote 3429250001 left entries, 3429250001 final
+[P2] Table 3.a took 94.2078 sec, wrote 3439651474 right entries
+[P2] Table 3.b took 40.1354 sec, wrote 3439651474 left entries, 3439651474 final
+[P2] Table 4.a took 94.7786 sec, wrote 3465565443 right entries
+[P2] Table 4.b took 40.652 sec, wrote 3465618425 left entries, 3465618425 final
+[P2] Table 5.a took 96.8906 sec, wrote 3531954194 right entries
+[P2] Table 5.b took 41.3195 sec, wrote 3532115977 left entries, 3532115977 final
+[P2] Table 6.a took 99.3681 sec, wrote 3712077492 right entries
+[P2] Table 6.b took 44.0585 sec, wrote 3712134289 left entries, 3712134289 final
+[P2] Table 7.a took 16.1691 sec, wrote 4292014683 right entries
+[P2] Table 7.b took 29.0573 sec, wrote 4292276827 left entries, 4292276827 final
+Phase 2 took 783.304 sec, wrote 21871046993 entries to final plot
+
+****************************************************************************************
+**                                 Phase 3: writting plot                             **
+****************************************************************************************
+[P3] Starting to write C1 and C3 tables
+[P3] Finished writing C1 and C3 tables
+[P3] Writing C2 table
+[P3] Finished writing C2 table
+Phase 3 took 29.7548 sec, final plot size is 108798779409 bytes
+Total plot creation time was 1365.73 sec (22.7621 min)
+```
+
+
+3 arc_plot 110G ddr4-3200
 ```
 ****************************************************************************************
 **                                 Phase 1: creating plot                             **
@@ -92,7 +137,7 @@ Phase 3 took 24.9281 sec, final plot size is 108759691646 bytes
 Total plot creation time was 1112.39 sec (18.5398 min)
 ```
 
-arc_plot 110G ddr4-3444
+4. arc_plot 110G ddr4-3444
 ```
 ****************************************************************************************
 **                                 Phase 1: creating plot                             **
@@ -135,7 +180,7 @@ Phase 3 took 25.2806 sec, final plot size is 108790133835 bytes
 Total plot creation time was 1078.97 sec (17.9829 min)
 ```
 
-arc_plot 110G ddr4-3800
+5. arc_plot 110G ddr4-3800
 ```
 ****************************************************************************************
 **                                 Phase 1: creating plot                             **
@@ -178,7 +223,7 @@ Phase 3 took 28.0967 sec, final plot size is 108804791853 bytes
 Total plot creation time was 980.89 sec (16.3482 min)
 ```
 
-arc_plot 110G ddr4-3900
+6. arc_plot 110G ddr4-3900
 ```
 ****************************************************************************************
 **                                 Phase 1: creating plot                             **
