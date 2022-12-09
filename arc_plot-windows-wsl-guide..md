@@ -22,9 +22,12 @@ wsl --shutdown
 ```
 to make this config take effect.
 
-4, all done ,restart your ubuntu 22.04 in app,
+4. all done ,restart your ubuntu 22.04 in app,
  arc_plot can run as same as in ubunut linux.
 
+5. if you need add cuda support in WSL, please check nvidia's official method.
+
+https://docs.nvidia.com/cuda/wsl-user-guide/index.html
 
 hint:
 
