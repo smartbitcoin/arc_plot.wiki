@@ -4,6 +4,6 @@ POC NRD benchmark. https://github.com/smartbitcoin/arc_plot/wiki/POC-NRD-benchma
 
 13900k cpu bench:  https://github.com/smartbitcoin/arc_plot/wiki/i9-13900k-benchmark
 
-rtx 3090 gpu bench: https://github.com/smartbitcoin/arc_plot/wiki/rtx-3090-arc_plot-0.6.2-bench
+rtx 3090 gpu bench: https://github.com/smartbitcoin/arc_plot/wiki/rtx-3090-arc_plot-0.7-benchmark
 
 Windows WSL guide: https://github.com/smartbitcoin/arc_plot/wiki/arc_plot-windows-wsl-guide.
