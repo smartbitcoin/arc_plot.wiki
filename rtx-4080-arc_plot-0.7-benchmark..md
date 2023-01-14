@@ -4,7 +4,7 @@ hardware:
 rtx 4080 stock, amd 5950x, 3600MH/s ram
 
 [gentoo@arch5950x arc_plot]$ ./arc_plot -t /mnt/nvme01/ -r 16 -f [redacted] -c [redacted] -G
-
+```
 ** ARC_PLOT CPU + GPU plotter version: 0.7-d38e551***************
 
  
@@ -72,3 +72,4 @@ Total plot creation time was 569.075 sec (9.48459 min)
  
 
 ** Plotting Done! **
+```
